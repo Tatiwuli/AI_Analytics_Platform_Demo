@@ -1,0 +1,20 @@
+# Web Framework
+streamlit==1.39.0
+streamlit-tags==1.2.8
+streamlit-option-menu==0.4.0
+
+# Environment & Configuration
+python-dotenv==1.0.1
+
+# LLM & AI
+openai==1.53.0
+token-count==0.2.1
+
+# Web Scraping
+beautifulsoup4==4.12.3
+selenium==4.26.1
+webdriver-manager==4.0.2
+html2text==2024.2.26
+
+# Database
+pymongo==4.10.1
